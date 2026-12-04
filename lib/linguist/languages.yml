@@ -724,6 +724,18 @@ Bend:
   ace_mode: text
   color: "#8b83b5"
   language_id: 571794812
+Bender:
+  type: programming
+  color: "#9aa7b0"
+  extensions:
+  - ".ben"
+  tm_scope: source.bender
+  ace_mode: scheme
+  codemirror_mode: scheme
+  codemirror_mime_type: text/x-scheme
+  interpreters:
+  - bender
+  language_id: 314533245
 Berry:
   type: programming
   extensions:
