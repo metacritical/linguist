@@ -305,6 +305,10 @@ class TestBlob < Minitest::Test
     assert sample_blob("Go/testdata/foo.yml").vendored?
   end
 
+  def test_bender_script
+    assert_equal "Bender", Blob.new("script", "#!/usr/bin/env bender\n(print :ok)\n").language.name
+  end
+
   def test_language
     # Failures are reasonable in some cases, such as when a file is fully valid in more than one language.
     allowed_failures = {
